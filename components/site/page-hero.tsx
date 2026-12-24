@@ -71,8 +71,8 @@ export function PageHero({
           </div>
 
           {art ? (
-            <figure className="clay relative rounded-[2.4rem] p-2">
-              <div className="clay-art overflow-hidden rounded-[1.95rem]">
+            <figure className="clay relative rounded-[2rem] p-2 sm:rounded-[2.4rem]">
+              <div className="clay-art aspect-[16/10] overflow-hidden rounded-[1.55rem] sm:aspect-auto sm:rounded-[1.95rem]">
                 <Image
                   src={art.src}
                   alt={art.alt}
@@ -80,7 +80,7 @@ export function PageHero({
                   height={art.height}
                   priority
                   sizes="(min-width: 1024px) 540px, 100vw"
-                  className="h-auto w-full"
+                  className="h-full w-full object-contain sm:h-auto sm:object-cover"
                 />
               </div>
             </figure>
