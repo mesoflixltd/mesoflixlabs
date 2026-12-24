@@ -57,7 +57,7 @@ export default function ContactPage() {
                 <ul className="mt-4 grid gap-4">
                   <li className="flex items-start gap-3">
                     <span className="clay-icon-well grid size-10 shrink-0 place-items-center rounded-xl">
-                      <Mail className="size-4 text-[#8a3a10]" />
+                      <Mail className="size-4 text-brand-ink" aria-hidden />
                     </span>
                     <span>
                       <span className="block text-[0.8rem] text-muted-foreground">Email</span>
@@ -71,7 +71,7 @@ export default function ContactPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="clay-icon-well grid size-10 shrink-0 place-items-center rounded-xl">
-                      <MapPin className="size-4 text-[#8a3a10]" />
+                      <MapPin className="size-4 text-brand-ink" aria-hidden />
                     </span>
                     <span>
                       <span className="block text-[0.8rem] text-muted-foreground">Based in</span>
@@ -83,7 +83,7 @@ export default function ContactPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="clay-icon-well grid size-10 shrink-0 place-items-center rounded-xl">
-                      <Clock className="size-4 text-[#8a3a10]" />
+                      <Clock className="size-4 text-brand-ink" aria-hidden />
                     </span>
                     <span>
                       <span className="block text-[0.8rem] text-muted-foreground">Response time</span>

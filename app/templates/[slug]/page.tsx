@@ -264,7 +264,7 @@ export default async function TemplatePage({ params }: PageProps) {
                       <ClayIcon
                         name={item.icon}
                         className="size-11 rounded-[1rem]"
-                        iconClassName="size-7"
+                        iconClassName="size-5"
                       />
                       <span>
                         <span className="block text-[0.88rem] font-semibold">{item.title}</span>

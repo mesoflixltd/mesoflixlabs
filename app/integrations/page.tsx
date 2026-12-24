@@ -151,7 +151,7 @@ export default function IntegrationsPage() {
               <article className="clay-well flex h-full flex-col justify-between gap-5 rounded-[1.95rem] p-6">
                 <div>
                   <span className="clay-icon-well grid size-12 place-items-center rounded-[1.15rem]">
-                    <RefreshCw className="size-5 text-[#8a3a10]" />
+                    <RefreshCw className="size-5 text-brand-ink" aria-hidden />
                   </span>
                   <h3 className="font-display mt-5 text-[1.35rem] leading-tight font-semibold tracking-[-0.025em]">
                     More on the way

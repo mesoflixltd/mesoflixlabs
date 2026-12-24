@@ -263,7 +263,7 @@ export default function SeoPage() {
                   <ClayIcon
                     name={skill.icon}
                     className="size-11 rounded-[1rem]"
-                    iconClassName="size-6"
+                    iconClassName="size-5"
                   />
                   <h3 className="font-display text-[1.05rem] leading-tight font-semibold tracking-[-0.02em]">
                     {skill.title}

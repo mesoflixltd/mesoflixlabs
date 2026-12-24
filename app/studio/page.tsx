@@ -188,7 +188,7 @@ export default function StudioPage() {
                   <ClayIcon
                     name={feature.icon}
                     className="size-11 rounded-[1rem]"
-                    iconClassName="size-6"
+                    iconClassName="size-5"
                   />
                   <h3 className="font-display text-[1.08rem] leading-tight font-semibold tracking-[-0.02em]">
                     {feature.title}

@@ -1,8 +1,54 @@
-import Image from 'next/image'
+import {
+  ChartColumn,
+  CircleCheck,
+  Clock,
+  Folder,
+  Image as ImageIcon,
+  Lightbulb,
+  LockKeyhole,
+  MapPin,
+  Megaphone,
+  MessageSquareText,
+  Monitor,
+  NotebookPen,
+  Palette,
+  PenLine,
+  Rocket,
+  Search,
+  Settings,
+  ShieldCheck,
+  Smartphone,
+  Sparkles,
+  Star,
+  Target,
+  Wallet,
+  type LucideIcon,
+} from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-const ICON_NAMES: Record<string, string> = {
-  picture: 'camera',
+const ICONS: Record<string, LucideIcon> = {
+  wallet: Wallet,
+  lock: LockKeyhole,
+  settings: Settings,
+  shield: ShieldCheck,
+  mobile: Smartphone,
+  clock: Clock,
+  picture: ImageIcon,
+  computer: Monitor,
+  zoom: Search,
+  megaphone: Megaphone,
+  pencil: PenLine,
+  notebook: NotebookPen,
+  chat: MessageSquareText,
+  star: Star,
+  folder: Folder,
+  target: Target,
+  mappin: MapPin,
+  bulb: Lightbulb,
+  palette: Palette,
+  rocket: Rocket,
+  tick: CircleCheck,
+  chart: ChartColumn,
 }
 
 export function ClayIcon({
@@ -16,20 +62,19 @@ export function ClayIcon({
   className?: string
   iconClassName?: string
 }) {
+  const Icon = ICONS[name] ?? Sparkles
+
   return (
     <span
       className={cn(
-        'clay-icon-well grid size-12 shrink-0 place-items-center rounded-[1.15rem]',
+        'clay-icon-well grid size-12 shrink-0 place-items-center rounded-[1.15rem] text-brand-ink',
         className,
       )}
+      role={label ? 'img' : undefined}
+      aria-label={label}
+      aria-hidden={label ? undefined : true}
     >
-      <Image
-        src={`/icons/clay/${ICON_NAMES[name] ?? name}.webp`}
-        alt={label ?? ''}
-        width={36}
-        height={36}
-        className={cn('size-9 object-contain drop-shadow-[0_2px_2px_rgba(90,45,10,0.22)]', iconClassName)}
-      />
+      <Icon className={cn('size-[1.35rem]', iconClassName)} strokeWidth={2} />
     </span>
   )
 }
