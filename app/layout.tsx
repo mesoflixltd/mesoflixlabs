@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Bricolage_Grotesque, Geist } from 'next/font/google'
+import { ThemeProvider } from '@/components/site/theme-provider'
 import './globals.css'
 
 const geist = Geist({
@@ -51,8 +52,11 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
-  themeColor: '#05080d',
+  colorScheme: 'light dark',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f5eee2' },
+    { media: '(prefers-color-scheme: dark)', color: '#15100b' },
+  ],
   width: 'device-width',
   initialScale: 1,
 }
@@ -65,10 +69,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geist.variable} ${bricolage.variable} bg-background`}
     >
       <body className="bg-background font-sans text-foreground antialiased">
-        {children}
+        <ThemeProvider>{children}</ThemeProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

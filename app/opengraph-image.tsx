@@ -4,12 +4,6 @@ export const alt = 'MesoflixLabs — Build. Rank. Promote.'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
-const BARS = [
-  { height: 26, opacity: 0.55 },
-  { height: 42, opacity: 0.8 },
-  { height: 60, opacity: 1 },
-]
-
 export default async function OpengraphImage() {
   return new ImageResponse(
     (
@@ -20,54 +14,64 @@ export default async function OpengraphImage() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          padding: '76px',
-          background: 'linear-gradient(160deg, #0b1a1e 0%, #05080d 58%)',
-          color: '#e9f1ef',
+          padding: '72px',
+          background: 'linear-gradient(155deg, #fdf8f0 0%, #f2e7d6 100%)',
+          color: '#251911',
+          position: 'relative',
         }}
       >
+        <div
+          style={{
+            position: 'absolute',
+            right: -120,
+            top: -140,
+            width: 520,
+            height: 520,
+            borderRadius: 999,
+            background: 'linear-gradient(160deg, #ffd0b0 0%, #ff8a52 60%, #f25c22 100%)',
+            opacity: 0.32,
+          }}
+        />
+
         <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
           <div
             style={{
               display: 'flex',
-              alignItems: 'flex-end',
+              alignItems: 'center',
               justifyContent: 'center',
-              gap: 8,
-              width: 68,
-              height: 68,
-              borderRadius: 22,
-              background: 'linear-gradient(150deg, #bdfdeb 0%, #52e8c7 40%, #17a58d 100%)',
-              paddingBottom: 18,
+              width: 76,
+              height: 76,
+              borderRadius: 24,
+              background: 'linear-gradient(150deg, #ffb98f 0%, #ff7d43 40%, #dc4d0d 100%)',
             }}
           >
-            {BARS.map((bar, index) => (
-              <div
-                key={index}
-                style={{
-                  width: 10,
-                  height: bar.height,
-                  borderRadius: 5,
-                  background: '#02231e',
-                  opacity: bar.opacity,
-                }}
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M6.1 17.2V8.9c0-1.34 1.6-2 2.53-1.04L12 11.3l3.37-3.44c.93-.96 2.53-.3 2.53 1.04v8.3"
+                stroke="#2a1005"
+                strokeWidth="2.9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
-            ))}
+            </svg>
           </div>
-          <div style={{ display: 'flex', fontSize: 34, fontWeight: 600, letterSpacing: -0.5 }}>
-            mesoflix<span style={{ color: '#4fe9c6' }}>labs</span>
+          <div style={{ display: 'flex', fontSize: 36, fontWeight: 600, letterSpacing: -0.8 }}>
+            Mesoflix
+            <span style={{ color: '#e04f13' }}>Labs</span>
           </div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -6, lineHeight: 1 }}>
+          <div style={{ fontSize: 138, fontWeight: 700, letterSpacing: -7, lineHeight: 0.95 }}>
             Build. Rank.
           </div>
           <div
             style={{
-              fontSize: 132,
+              fontSize: 138,
               fontWeight: 700,
-              letterSpacing: -6,
-              lineHeight: 1,
-              color: '#4fe9c6',
+              letterSpacing: -7,
+              lineHeight: 0.95,
+              color: '#e4500f',
             }}
           >
             Promote.
@@ -80,11 +84,11 @@ export default async function OpengraphImage() {
             alignItems: 'center',
             justifyContent: 'space-between',
             fontSize: 28,
-            color: '#90a3a7',
+            color: '#6e5c4b',
           }}
         >
-          <span>Studio, SEO and Ads for digital entrepreneurs.</span>
-          <span style={{ color: '#ffb765' }}>mesoflixlabs.com</span>
+          <span>One subscription. Studio, SEO and Ads for digital entrepreneurs.</span>
+          <span style={{ color: '#b83d0b', fontWeight: 600 }}>mesoflixlabs.com</span>
         </div>
       </div>
     ),

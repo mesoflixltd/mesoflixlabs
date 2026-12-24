@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <radialGradient id="mint" cx="30%" cy="0%" r="120%">
-      <stop offset="0%" stop-color="#bdfdeb" />
-      <stop offset="36%" stop-color="#52e8c7" />
-      <stop offset="100%" stop-color="#17a58d" />
+    <radialGradient id="clay" cx="28%" cy="0%" r="130%">
+      <stop offset="0%" stop-color="#ffc49f" />
+      <stop offset="36%" stop-color="#ff7d43" />
+      <stop offset="100%" stop-color="#dc4d0d" />
     </radialGradient>
   </defs>
-  <rect width="64" height="64" rx="18" fill="url(#mint)" />
-  <rect x="15" y="36" width="9" height="14" rx="3.5" fill="#02231e" opacity="0.55" />
-  <rect x="27.5" y="26" width="9" height="24" rx="3.5" fill="#02231e" opacity="0.8" />
-  <rect x="40" y="14" width="9" height="36" rx="3.5" fill="#02231e" />
+  <rect width="64" height="64" rx="19" fill="url(#clay)" />
+  <path
+    d="M16.5 44V24.8c0-3.3 3.9-4.9 6.2-2.5L32 31.8l9.3-9.5c2.3-2.4 6.2-.8 6.2 2.5V44"
+    fill="none"
+    stroke="#2a1005"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
 </svg>
